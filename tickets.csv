@@ -1,0 +1,106 @@
+ticket_id,team,description
+T001,Telecom,Router XR200 blinking red continuously after firmware update
+T002,Telecom,5G signal dropping intermittently in urban coverage zone
+T003,Telecom,Fiber optic cable showing signal loss on ONT device
+T004,Telecom,DSLAM port configuration error causing broadband failure
+T005,Telecom,LTE band switching failure on tower sector 3
+T006,Telecom,VoLTE call drops after 2 minutes on all devices
+T007,Telecom,SIM card not registering on 4G network after swap
+T008,Telecom,GPON splitter showing high attenuation on port 7
+T009,Telecom,BGP route flapping causing packet loss on core network
+T010,Telecom,IMS registration failure for enterprise SIP trunk
+T011,Telecom,Router XR500 not assigning DHCP IP to connected devices
+T012,Telecom,SMS gateway timing out during bulk message delivery
+T013,Telecom,Network slicing configuration error on 5G SA core
+T014,Telecom,Roaming profile not activating for international SIM
+T015,Telecom,Bandwidth throttling incorrectly applied on unlimited plan
+T016,Telecom,Tower handover failure causing dropped calls at cell boundary
+T017,Telecom,MPLS label switching path down between two POPs
+T018,Telecom,OLT chassis showing critical alarm on slot 4
+T019,Telecom,Packet jitter exceeding 50ms on enterprise leased line
+T020,Telecom,DNS resolution failing for all subscribers on node N12
+T021,BFSI,VPN connection dropping after corporate firewall policy update
+T022,BFSI,Internet banking portal login page returning 403 forbidden
+T023,BFSI,Authentication service throwing timeout for LDAP queries
+T024,BFSI,Trading platform latency exceeding 200ms during market hours
+T025,BFSI,Core banking API returning null response for account balance
+T026,BFSI,Two-factor authentication SMS not delivered to customers
+T027,BFSI,Leased line connectivity lost between branch and data center
+T028,BFSI,Payment gateway timing out during transaction processing
+T029,BFSI,ATM network offline due to MPLS circuit disruption
+T030,BFSI,SSL certificate expired on mobile banking application server
+T031,BFSI,VPN users unable to access internal ERP after AD migration
+T032,BFSI,Firewall blocking RDP connections to critical trading servers
+T033,BFSI,SWIFT messaging network connectivity failure at primary node
+T034,BFSI,Branch router showing WAN interface down since morning
+T035,BFSI,Data replication lag exceeding 30 minutes on DR site
+T036,BFSI,Network bandwidth saturation on 1Gbps leased line during EOD
+T037,BFSI,Core switch showing high CPU utilization at 98 percent
+T038,BFSI,BGP peering lost with ISP causing internet outage at HQ
+T039,BFSI,Load balancer health check failing for banking microservices
+T040,BFSI,IPSec tunnel flapping between headquarters and disaster recovery site
+T041,Airline,Flight booking API returning 503 service unavailable error
+T042,Airline,Passenger check-in application extremely slow at all counters
+T043,Airline,Departure control system unable to sync with central server
+T044,Airline,Airport WiFi infrastructure overloaded during peak boarding
+T045,Airline,Baggage tracking RFID system losing connectivity at terminal 2
+T046,Airline,In-flight entertainment system not loading content on row 14-20
+T047,Airline,Ground crew communication radio interference from new tower
+T048,Airline,Real-time flight status API not updating for delayed flights
+T049,Airline,Boarding pass scanner rejecting valid QR codes at gate B7
+T050,Airline,Crew scheduling application login failure after password policy change
+T051,Airline,Aviation fuel management system network timeout at refueling station
+T052,Airline,ACARS messaging system showing high message delivery latency
+T053,Airline,Airline revenue management system reporting stale inventory data
+T054,Airline,Gate assignment system not syncing with operations control center
+T055,Airline,Passenger manifest upload failing to customs API with 400 error
+T056,Airline,Flight operations network switch showing duplex mismatch errors
+T057,Airline,Cockpit datalink communication failing on three aircraft
+T058,Airline,Loyalty program API timing out during redemption transactions
+T059,Airline,Cargo tracking system losing packets on warehouse network segment
+T060,Airline,Weather data feed integration failing due to SSL handshake error
+T061,Retail,POS terminal losing network connectivity every 30 minutes
+T062,Retail,Inventory management system unable to sync with central warehouse
+T063,Retail,Barcode scanner not communicating with checkout system
+T064,Retail,Store WiFi dropping connections during peak shopping hours
+T065,Retail,E-commerce platform showing 504 gateway timeout during sale event
+T066,Retail,Digital signage network not pushing updated content to screens
+T067,Retail,ERP system login failing for store managers after overnight update
+T068,Retail,Price update sync failing between headquarters and 50 branch stores
+T069,Retail,CCTV network bandwidth saturation causing dropped frames
+T070,Retail,Customer loyalty app unable to connect to points redemption server
+T071,Retail,Self-checkout kiosk freezing during payment processing step
+T072,Retail,Supply chain visibility platform showing outdated shipment data
+T073,Retail,Store network router rebooting randomly every few hours
+T074,Retail,Mobile payment terminal SSL certificate validation error
+T075,Retail,Warehouse management system unable to print shipping labels
+T076,Retail,Click and collect order notification system not sending SMS
+T077,Retail,Retail analytics dashboard showing no data since last migration
+T078,Retail,Network QoS misconfigured causing VoIP calls to drop in stores
+T079,Retail,Franchise portal login broken after SAML SSO configuration change
+T080,Retail,Loss prevention alert system not triggering on sensor activation
+T081,Healthcare,Hospital patient management system login failing for nurses
+T082,Healthcare,Medical imaging PACS system timing out on large DICOM file transfers
+T083,Healthcare,ICU monitoring network showing packet loss on critical segment
+T084,Healthcare,Electronic health records API returning 500 error on patient lookup
+T085,Healthcare,Pharmacy dispensing system unable to connect to central drug database
+T086,Healthcare,Telemedicine video call quality degraded due to bandwidth issue
+T087,Healthcare,Lab results integration system failing to push updates to EHR
+T088,Healthcare,Hospital WiFi dropping connections in radiology department
+T089,Healthcare,Medical device telemetry data not reaching central monitoring station
+T090,Healthcare,Ambulance dispatch system showing communication failure with GPS
+T091,Healthcare,Blood bank inventory system showing stale data after server restart
+T092,Healthcare,Healthcare VPN access failing for remote doctors after MFA update
+T093,Healthcare,Nurse call system network latency causing delayed alerts
+T094,Healthcare,Clinical trial data platform showing sync errors with external lab
+T095,Healthcare,Patient appointment reminder SMS system not delivering messages
+T096,Manufacturing,Factory floor SCADA system losing connectivity to PLC units
+T097,Manufacturing,ERP production module timing out during shift change processing
+T098,Manufacturing,Industrial IoT sensors not transmitting data to cloud dashboard
+T099,Manufacturing,Quality control inspection system network error on assembly line 3
+T100,Manufacturing,Warehouse robotics system losing WiFi signal in zone B
+T101,Manufacturing,Supply chain tracking portal showing stale shipment records
+T102,Manufacturing,Machine maintenance alert system not sending notifications
+T103,Manufacturing,Production planning system failing to sync with inventory module
+T104,Manufacturing,Remote monitoring system for CNC machines showing offline status
+T105,Manufacturing,Digital twin platform losing real-time data feed from sensors
