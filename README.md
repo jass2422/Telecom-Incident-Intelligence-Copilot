@@ -1,3 +1,7 @@
+<img width="1911" height="852" alt="image" src="https://github.com/user-attachments/assets/be992761-9c72-44af-8c78-b00fedc5940a" />
+
+
+
 # Telecom-Incident-Intelligence-Copilot
 
 ## Problem Statement
